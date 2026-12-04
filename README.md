@@ -8,6 +8,16 @@
 
 短片导出保留照片比例，在 1080p 画布范围内用原图细节重采样现有的深度网格。拍摄原图按相机输出保存。
 
+## 权重下载
+
+模型页提供许可、版本和完整文件列表。Hugging Face 需要先在模型页接受许可，再使用账户的读取权限。 [Hugging Face 模型页](https://huggingface.co/Omni-AI-org/spatial-polaroid-sharp-768) · [ModelScope 模型页](https://www.modelscope.cn/models/omniai.org/spatial-polaroid-sharp-768)
+
+| 文件 | 下载 |
+| --- | --- |
+| `sharp-768-group4.mlmodelc.tar` | [Hugging Face](https://huggingface.co/Omni-AI-org/spatial-polaroid-sharp-768/resolve/main/sharp-768-group4.mlmodelc.tar) · [ModelScope](https://www.modelscope.cn/models/omniai.org/spatial-polaroid-sharp-768/resolve/master/sharp-768-group4.mlmodelc.tar) |
+
+权重为 SHARP 的衍生模型，仅供非商业研究。手动下载时请同时保留模型仓库中的 `LICENSE_MODEL`。
+
 ## 编译和签名
 
 1. 使用 Xcode 16 或更新版本，以及 XcodeGen。目标为 iOS 18+ iPhone。
