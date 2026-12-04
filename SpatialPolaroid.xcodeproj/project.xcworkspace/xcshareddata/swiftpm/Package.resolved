@@ -1,0 +1,14 @@
+{
+  "originHash" : "692ec61de894bcb208b8f2ab0efba2d416eb77add2dbcba9f0803dbf8df151c0",
+  "pins" : [
+    {
+      "identity" : "spatial-polaroid-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/omniai-org/spatial-polaroid-ios-sdk.git",
+      "state" : {
+        "revision" : "b994ad1c11a6242d369aa49119d5658af6a08e14"
+      }
+    }
+  ],
+  "version" : 3
+}

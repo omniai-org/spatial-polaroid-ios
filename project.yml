@@ -1,0 +1,39 @@
+name: SpatialPolaroid
+options:
+  deploymentTarget:
+    iOS: "18.0"
+packages:
+  SharpSpatialSDK:
+    url: https://github.com/omniai-org/spatial-polaroid-ios-sdk.git
+    revision: b994ad1c11a6242d369aa49119d5658af6a08e14
+targets:
+  SpatialPolaroid:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - path: Config/ModelRelease.json
+        buildPhase: resources
+      - path: Config/BundledModel
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: SharpSpatialSDK
+        product: SharpSpatialSDK
+      - package: SharpSpatialSDK
+        product: SharpSpatialDemoSupport
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.sharpspatial.SpatialPolaroid
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_CFBundleDisplayName: SpatialPolaroid
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CADisableMinimumFrameDurationOnPhone: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: 1
+        SWIFT_VERSION: 5.0
+        MARKETING_VERSION: 0.1.0
+        CURRENT_PROJECT_VERSION: 1
+        INFOPLIST_KEY_NSCameraUsageDescription: 使用相机拍摄空间照片。
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: 将原图和空间短片保存到照片。

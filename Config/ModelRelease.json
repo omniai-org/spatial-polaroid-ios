@@ -1,0 +1,21 @@
+{
+  "bytes": 295946240,
+  "sha256": "64881583e92e48d7251a105c9b1cc5dfa26bb9d482d4232368f90a3b3e4c1bc1",
+  "gaussianCount": 294912,
+  "functionName": "sharp_768",
+  "mirrors": [
+    {
+      "id": "Hugging Face",
+      "url": "https://huggingface.co/Omni-AI-org/spatial-polaroid-sharp-768/resolve/6df8aa78cab6bc8f806bf83c156ec66beadc24cf/sharp-768-group4.mlmodelc.tar",
+      "accessPage": "https://huggingface.co/Omni-AI-org/spatial-polaroid-sharp-768",
+      "authorization": "bearer"
+    },
+    {
+      "id": "ModelScope",
+      "url": "https://www.modelscope.cn/api/v1/models/omniai.org/spatial-polaroid-sharp-768/repo?Revision=master&FilePath=sharp-768-group4.mlmodelc.tar",
+      "accessPage": "https://www.modelscope.cn/models/omniai.org/spatial-polaroid-sharp-768",
+      "authorization": "none"
+    }
+  ],
+  "modifications": "B4+L4 架构在薄前景投影损失下微调 64 步。对 144 个矩阵应用 INT4 K-means 后训练量化，沿输出轴每 4 通道共用一组 FP16 查找表，其余保留混合精度。共享 768 和 1536 两个 Core ML 入口，默认 sharp_768。"
+}
